@@ -1,0 +1,27 @@
+# Ananta Japa
+
+> Ananta Japa is a digital japa mala. Tap to count each chant, or count by voice when you want your hands free.
+
+Made by Balkrishna Enterprise (Balkrishna Games). Google Play: https://play.google.com/store/apps/details?id=com.anantajapa.app
+
+## Features
+- Your mantra: Choose Radhe Radhe, Hare Krishna, Om Namah Shivaya, the Gayatri Mantra or your own.
+- Tap or voice: Count by tap, or let voice counting follow you as you chant aloud.
+- A steady practice: Reminders at the times you choose, daily counts, lifetime chants and streaks.
+- Chant with others: Create or join a group with family and friends and follow shared progress.
+
+## Questions
+- Is Ananta Japa free? Yes. Ananta Japa is free to download, and it shows ads.
+- Can I count by voice? Yes. Voice counting uses Android speech recognition and needs microphone permission. How well it works can vary by device, language and surroundings.
+- Which mantras can I chant? Radhe Radhe, Hare Krishna, Om Namah Shivaya and the Gayatri Mantra are included, and you can add your own.
+- How many counts are in a mala? You work toward a mala of 108 repetitions, or set a personal daily goal.
+- Can I chant with my family? Yes. Create or join a group, take part in group challenges and follow shared progress on leaderboards.
+
+## Pages
+- [Privacy policy](https://balkrishnagames.github.io/Ananta_chant_legal/privacy-policy.html)
+- [Terms](https://balkrishnagames.github.io/Ananta_chant_legal/terms-and-conditions.html)
+- [Account deletion](https://balkrishnagames.github.io/Ananta_chant_legal/account-deletion.html)
+
+## More
+- [All games and apps by Balkrishna Games](https://balkrishnagames.github.io/)
+- Contact: balkrishnagames@gmail.com
